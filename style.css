@@ -419,7 +419,7 @@ section {
     color: #29465f;
     border-radius: 6px;
     font-weight: 700;
-    transition: 0.25s ease;
+    transition: 0.26s ease;
 }
 .tab:hover {
     background: #dce8f5;
