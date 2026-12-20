@@ -294,7 +294,7 @@ section {
     border: 1px solid #dfe7ef;
     padding: 28px 23px;
     border-radius: 11px;
-    transition: 0.25s ease;
+    transition: 0.26s ease;
 }
 .feature-card:hover {
     transform: translateY(-5px);
